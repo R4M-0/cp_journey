@@ -1,0 +1,8 @@
+3
+5
+abbab
+5
+abcac
+4
+acpc
+
